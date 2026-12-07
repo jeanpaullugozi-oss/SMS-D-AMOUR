@@ -1,0 +1,10 @@
+{
+  "name": "SMS D'AMOUR (1500+)",
+  "short_name": "SMS d'amour",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8fa",
+  "theme_color": "#e83e72",
+  "description": "Plus de 1500 SMS d'amour hors ligne.",
+  "icons": []
+}
