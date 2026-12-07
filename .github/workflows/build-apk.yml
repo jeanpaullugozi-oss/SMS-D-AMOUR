@@ -4,8 +4,6 @@ name: Construire APK Android
 on:
   workflow_dispatch:
   push:
-    branches:
-      - main
 
 jobs:
   build:
@@ -28,6 +26,11 @@ jobs:
 
       - name: Installer les dependances
         run: npm install
+
+      - name: Preparer les fichiers web
+        run: |
+          mkdir -p www
+          cp index.html app.js style.css messages.json manifest.webmanifest sw.js www/
 
       - name: Ajouter Android
         run: npx cap add android
